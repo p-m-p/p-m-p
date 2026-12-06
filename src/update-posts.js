@@ -6,9 +6,9 @@ async function getPosts(url, count = 3) {
 
   if (response.ok) {
     const data = await response.text()
-    const parser = new XMLParser({
-      processEntities: { maxTotalExpansions: 50000 },
-    })
+    // Leave each post's content unparsed, as only its title, link and date are
+    // used, and code samples in the content are full of entities
+    const parser = new XMLParser({ stopNodes: ['feed.entry.content'] })
     const { feed } = parser.parse(data)
 
     return feed.entry.slice(0, count)
@@ -27,7 +27,10 @@ function postDate(date) {
 }
 
 const posts = (await getPosts('https://philparsons.co.uk/feed/feed.xml'))
-  .map((post) => `[**${post.title}**](${post.id})<br><sub>${postDate(post.updated)}</sub>`)
+  .map(
+    (post) =>
+      `[**${post.title}**](${post.id})<br><sub>${postDate(post.updated)}</sub>`
+  )
   .join('\n\n')
 
 writeFileSync(
