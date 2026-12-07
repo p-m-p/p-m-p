@@ -3,11 +3,11 @@ Hey 👋🏻, I'm Phil — a Principal Engineer from London 🇬🇧 specialisin
 ## Recent blog posts
 
 <!-- blog posts -->
+[**Asserting on telemetry in micro-frontend tests**](https://philparsons.co.uk/blog/asserting-on-telemetry-in-micro-frontend-tests/)<br><sub>8 December 2026</sub>
+
 [**Developing and testing micro-frontends in isolation**](https://philparsons.co.uk/blog/developing-and-testing-micro-frontends-in-isolation/)<br><sub>6 December 2026</sub>
 
 [**Building a base micro-frontend with ports and adapters**](https://philparsons.co.uk/blog/building-a-base-micro-frontend-with-ports-and-adapters/)<br><sub>4 December 2026</sub>
-
-[**Ports and adapters for micro-frontends**](https://philparsons.co.uk/blog/ports-and-adapters-for-micro-frontends/)<br><sub>2 December 2026</sub>
 <!-- /blog posts -->
 
 Read [all my posts](https://philparsons.co.uk/blog/) on my blog.
