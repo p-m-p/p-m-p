@@ -3,11 +3,11 @@ Hey 👋🏻, I'm Phil — a Principal Engineer from London 🇬🇧 specialisin
 ## Recent blog posts
 
 <!-- blog posts -->
+[**Prioritising main thread work with the Scheduler API**](https://philparsons.co.uk/blog/prioritising-main-thread-work-with-the-scheduler-api/)<br><sub>19 December 2026</sub>
+
 [**Isolating micro-frontends with scoped custom element registries**](https://philparsons.co.uk/blog/isolating-micro-frontends-with-scoped-custom-element-registries/)<br><sub>12 December 2026</sub>
 
 [**Asserting on telemetry in micro-frontend tests**](https://philparsons.co.uk/blog/asserting-on-telemetry-in-micro-frontend-tests/)<br><sub>8 December 2026</sub>
-
-[**Developing and testing micro-frontends in isolation**](https://philparsons.co.uk/blog/developing-and-testing-micro-frontends-in-isolation/)<br><sub>6 December 2026</sub>
 <!-- /blog posts -->
 
 Read [all my posts](https://philparsons.co.uk/blog/) on my blog.
